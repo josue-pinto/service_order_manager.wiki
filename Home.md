@@ -24,3 +24,17 @@ Welcome to the service_order_manager wiki!
 2.4 Vuetify (componentes prontos)
 
 2.5 Vite (rápido e leve)
+
+3. Estrutura de telas
+
+3.1Login
+
+3.2Dashboard
+
+3.3 Lista de OS
+
+3.4 Cadastro/Edição de OS
+
+3.5 Lista de clientes
+
+3.6 Cadastro de clientes
