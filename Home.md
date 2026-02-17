@@ -1,15 +1,15 @@
 Welcome to the service_order_manager wiki!
 1. Backend (Java + Spring Boot)
 
-1. > > Spring Boot (REST API)
+1. 1 Spring Boot (REST API)
 
-1. > > Spring Data JPA (persistência)
+1. 2 Spring Data JPA (persistência)
 
-1. > > Banco de dados PostgreSQL 
+1. 3 Banco de dados PostgreSQL 
 
-1. > > Autenticação JWT
+1. 4 Autenticação JWT
 
-1. > > hospedagem: Render
+1. 5 hospedagem: Render
 
 <img width="645" height="214" alt="image" src="https://github.com/user-attachments/assets/ac5bac7d-d3d2-42a8-9b81-e52db03ec121" />
 
@@ -17,10 +17,10 @@ Welcome to the service_order_manager wiki!
 
 2. 1. Vue 3
 
-Pinia (store)
+2.2 Pinia (store)
 
-Axios (requisições)
+2.3 Axios (requisições)
 
-Vuetify (componentes prontos)
+2.4 Vuetify (componentes prontos)
 
-Vite (rápido e leve)
+2.5 Vite (rápido e leve)
