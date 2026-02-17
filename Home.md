@@ -15,7 +15,7 @@ Welcome to the service_order_manager wiki!
 
 2 - Frontend (Vue 3 + Vite)
 
-2. 1. Vue 3
+2.1. Vue 3
 
 2.2 Pinia (store)
 
